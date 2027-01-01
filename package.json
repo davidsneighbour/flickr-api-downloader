@@ -12,6 +12,6 @@
   "dependencies": {
     "dotenv": "^18.0.10",
     "node-fetch": "^3.3.2",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   }
 }
